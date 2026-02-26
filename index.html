@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guitar Spotlight</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🎸%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow"></div>
+    <header class="hero">
+      <p class="eyebrow">Guitar Page</p>
+      <h1>Hand-built tone in a pocket-sized page.</h1>
+      <p class="lead">
+        Tap the strings, read about the build, and let the site work like a mini brochure for the dream guitar you want to bring on tour.
+      </p>
+      <div class="hero-actions">
+        <button id="tone-button" class="pill">Switch tone</button>
+        <a class="pill link" href="#details">Learn about the build</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="details" class="card-grid">
+        <article class="card">
+          <h2>Modern USA Strat</h2>
+          <p>
+            Lightweight alder body, roasted maple neck, and a satin finish that lets your hand glide from the nut to the roundback heel.
+          </p>
+          <ul>
+            <li>Roasted maple neck, 12" radius, maple fingerboard</li>
+            <li>Custom hand-wound single coils + a fat humbucker bridge</li>
+            <li>Graphite nut, stainless frets, locking tuners</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Guitar page essentials</h2>
+          <p>
+            This SPA is static, zero build chain, just good vibes and a fast layout for your phone.
+          </p>
+          <p class="tone-label">
+            Current tone: <span id="tone-name">Vintage Sunshine</span>
+          </p>
+          <div class="tone-palette" id="tone-palette"></div>
+        </article>
+        <article class="card">
+          <h2>Audition the vibe</h2>
+          <p>Sample the clean chorus and the low-end shimmer.</p>
+          <audio controls>
+            <source src="https://cdn.pixabay.com/download/audio/2021/10/16/audio_fcb5711a40.mp3?filename=muted-guitar-11214.mp3" type="audio/mpeg" />
+            Your browser does not support the audio element.
+          </audio>
+        </article>
+      </section>
+
+      <section class="info-strip" aria-label="Guitar story">
+        <p>
+          Signed by a Tokyo luthier, tuned for both fingerstyle and stadium rock. Tap "Switch tone" to cycle through three presets that describe how the timber responds.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made for Sheffer • <a href="mailto:support@example.com">support@example.com</a></p>
+      <p>
+        Want more? <a href="https://github.com/dexterAI-bot/guitar-spotlight" target="_blank" rel="noreferrer">See the repo</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
